@@ -49,6 +49,44 @@
 
 
 
+> Git 操作笔记
+> ================================================================
+>
+> 一、查看 Git 版本
+> git --version        # 完整写法
+> git -v               # 简写
+>
+> 二、查看当前分支
+> git branch           # 显示所有本地分支
+>
+> 三、重置提交
+> git reset --hard HEAD~1    # 回退到上一个提交（丢弃改动）
+>
+> 四、配置用户信息
+> git config --global user.name "用户名"
+> git config --global user.email "邮箱"
+>
+> 五、代理设置
+> git config --global http.proxy http://127.0.0.1:7897      # 设置 HTTP 代理
+> git config --global --unset http.proxy                    # 取消 HTTP 代理
+>
+> 六、查看提交历史
+> git log              # 查看所有提交记录
+> git log --oneline    # 简洁版
+>
+> 七、查看远程地址
+> git remote -v        # 查看当前远程仓库地址
+>
+> 八、修改远程地址
+> git remote set-url origin 新地址    # 修改远程仓库地址
+>
+> 九、SSH 连接测试
+> ssh -T git@github.com    # 测试 GitHub SSH 连接
+
+
+
+
+
 
 
 
