@@ -1,4 +1,10 @@
-#东西在E:\front-end\vue-prime\vue-demo\src\components
+<!-- 
+东西在E:\front-end\vue-prime\vue-demo\src\components
+【【2026年Vue速成版】大学生一天学会Vue3，Vue从入门到精通，全程干货无废话，学web前端看这套就够了！】https://www.bilibili.com/video/BV1PVju6VEBq?p=11&vd_source=3424baa0ba17a6687e097f58c68731c5 
+【【2026年Vue速成版】大学生一天学会Vue3，Vue从入门到精通，全程干货无废话，学web前端看这套就够了！】https://www.bilibili.com/video/BV1fCj968EsY?p=12&vd_source=3424baa0ba17a6687e097f58c68731c5
+【【2026年Vue速成版】大学生一天学会Vue3，Vue从入门到精通，全程干货无废话，学web前端看这套就够了！】https://www.bilibili.com/video/BV1PVju6VEBq?p=18&vd_source=3424baa0ba17a6687e097f58c68731c5
+-->
+
 
 <template>
   <div class="hello">
